@@ -614,16 +614,14 @@ class Editor extends LitElement {
   }
 
   _loadDefaultSkin() {
+    this.layers.addBlankLayer();
+    this.layers.selectLayer(0);
+
     const image = new Image();
     image.crossOrigin = "anonymous";
 
     image.onload = () => {
       this.addLayerFromImage(image);
-    };
-
-    image.onerror = () => {
-      this.layers.addBlankLayer();
-      this.layers.selectLayer(0);
     };
 
     image.src = "/skins/steve.png";
