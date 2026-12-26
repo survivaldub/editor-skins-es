@@ -10,7 +10,7 @@ class MobileTabGroup extends LitElement {
     #nav {
       display: grid;
       grid-auto-flow: column;
-      grid-auto-columns: 1fr;
+      grid-auto-columns: auto;
       gap: 0.25rem;
       width: max-content;
       margin: 0.25rem;
@@ -31,7 +31,7 @@ class MobileTabGroup extends LitElement {
       color: rgb(204, 204, 204);
       text-align: center;
       padding: 0.125rem 0.25rem;
-      font-size: medium;
+      font-size: clamp(0.75rem, 4vw, 1rem);
     }
 
     #nav button.selected {

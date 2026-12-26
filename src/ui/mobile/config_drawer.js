@@ -60,7 +60,7 @@ class ConfigDrawer {
 
   _createFiltersTab() {
     const tab = new MobileTab();
-    tab.name = "Filters";
+    tab.name = "Filtros";
 
     const filters = new LayersTabFilters(this.editor);
     tab.appendChild(filters);
@@ -70,7 +70,7 @@ class ConfigDrawer {
 
   _createLayerTab() {
     const tab = new MobileTab();
-    tab.name = "Layer";
+    tab.name = "Capa";
 
     const buttons = new LayersTabButtons(this.editor);
     tab.appendChild(buttons);
@@ -80,7 +80,7 @@ class ConfigDrawer {
 
   _createImportTab() {
     const tab = new MobileTab();
-    tab.name = "Import";
+    tab.name = "Importar";
 
     const buttons = new ImportTabButtons(this.ui, this.editor);
     tab.appendChild(buttons);
@@ -90,7 +90,7 @@ class ConfigDrawer {
   
   _createExportTab() {
     const tab = new MobileTab();
-    tab.name = "Save";
+    tab.name = "Guardar";
 
     const buttons = new ExportTabButtons(this.ui, this.editor);
     tab.appendChild(buttons);

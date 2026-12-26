@@ -16,36 +16,36 @@ class BucketToolConfig extends BaseToolConfig {
 
   constructor(config, mobile = false) {
     super(config, {
-      camo: {type: "toggle", icon: "camo", title: "Toggle camo\nRandomly lightens and darkens the current color"},
-      blend: {type: "toggle", icon: "blend", title: "Toggle blend\nRandomly selects colors from the blend palette"},
-      bucketErase: {type: "toggle", icon: "eraser", title: "Toggle erase mode"},
+      camo: {type: "toggle", icon: "camo", title: "Camuflaje\nAclara y oscurece al azar el color actual"},
+      blend: {type: "toggle", icon: "blend", title: "Mezcla\nElige al azar colores de la paleta de mezcla"},
+      bucketErase: {type: "toggle", icon: "eraser", title: "Modo borrar"},
       fillStyle: {
         type: "select",
         options: [
           {
             icon: "fill-cube-connected",
             value: "fill-cube-connected",
-            title: "Cube connected (default)\nFills all connected pixels of the same color on all sides of the cube"
+            title: "Cubo, conectados (por defecto)\nRellena los píxeles conectados del mismo color en todas las caras del cubo"
           }, 
           {
             icon: "fill-face-connected",
             value: "fill-face-connected",
-            title: "Face connected\nFills all connected pixels of the same color on the face"
+            title: "Cara, conectados\nRellena los píxeles conectados del mismo color en la cara"
           }, 
           {
             icon: "fill-cube-replace",
             value: "fill-cube-replace",
-            title: "Cube replace\nFills the whole cube with the selected color"
+            title: "Cubo entero\nRellena todo el cubo con el color elegido"
           },
           {
             icon: "fill-face-replace",
             value: "fill-face-replace",
-            title: "Face replace\nFills the whole face with the selected color"
+            title: "Cara entera\nRellena toda la cara con el color elegido"
           },
           {
             icon: "replace-color",
             value: "replace-color",
-            title: "Replace Color\nIf enabled, will replace all pixels of the same color, on the whole canvas ignoring boundaries"
+            title: "Reemplazar color\nCambia todos los píxeles del mismo color en toda la skin, sin tener en cuenta los límites"
           },
         ],
       },
@@ -80,7 +80,7 @@ class BucketToolConfig extends BaseToolConfig {
     return html`
       <div id="main-mobile" class="group">
         <div>
-          <p class="title">Effects</p>
+          <p class="title">Efectos</p>
           <div class="group-sm">
             ${this._camoControl()}
             ${this._blendControl()}
@@ -88,7 +88,7 @@ class BucketToolConfig extends BaseToolConfig {
           </div>
         </div>
         <div>
-          <p class="title">Fill Style</p>
+          <p class="title">Estilo de Relleno</p>
           ${this._fillStyleControl()}
         </div>
       </div>

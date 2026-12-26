@@ -48,9 +48,9 @@ class GallerySkin extends LitElement {
 
   render() {
     const meta = this.metadata;
-    let title = "Click to add skin to project\n\n";
+    let title = "Haz clic para añadir la skin al proyecto\n\n";
     title += meta.name + "\n";
-    title += "by " + meta.author.name;
+    title += "de " + meta.author.name;
 
     return html`
       <button @click=${this._addSkin} title=${title}>

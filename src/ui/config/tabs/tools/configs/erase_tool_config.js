@@ -23,7 +23,7 @@ class EraseToolConfig extends BaseToolConfig {
         type: "select",
         options: [{icon: "square", value: "square"}, {icon: "circle", value: "circle"}]
       },
-      mirror: {type: "toggle", icon: "mirror", title: "Toggle mirror\nMirrors the stroke across the skin"},
+      mirror: {type: "toggle", icon: "mirror", title: "Espejo\nRepite el trazo en el otro lado de la skin"},
     }, mobile);
     this.tool = new EraseTool(config);
   }
@@ -57,17 +57,17 @@ class EraseToolConfig extends BaseToolConfig {
     return html`
       <div id="main-mobile" class="group">
         <div>
-          <p class="title">Effects</p>
+          <p class="title">Efectos</p>
           <div class="group-sm">
             ${this._mirrorControl()}
           </div>
         </div>
         <div>
-          <p class="title">Size</p>
+          <p class="title">Tamaño</p>
           ${this._sizeControl()}
         </div>
         <div>
-          <p class="title">Shape</p>
+          <p class="title">Forma</p>
           ${this._shapeControl()}
         </div>
       </div>

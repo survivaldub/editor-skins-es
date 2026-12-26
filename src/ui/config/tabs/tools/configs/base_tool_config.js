@@ -2,6 +2,9 @@ import { css, html, LitElement } from "lit";
 import { camelize } from "../../../../../helpers.js";
 import { OptionControl, OptionControlButton, ToggleControl } from "../../../controls.js";
 
+const PROPERTY_LABELS = {size: "Tamaño", shape: "Forma", force: "Fuerza"};
+const VALUE_LABELS = {square: "cuadrada", circle: "redonda"};
+
 class BaseToolConfig extends LitElement {
   static styles = css`
     #main {
@@ -146,7 +149,7 @@ class BaseToolConfig extends LitElement {
         button.title = entry.title;
         button.touchTooltip = entry.title;
       } else {
-        button.title = `Set ${property} to ${entry.value}`;
+        button.title = `${PROPERTY_LABELS[property] || property}: ${VALUE_LABELS[entry.value] || entry.value}`;
         button.touchTooltip = button.title;
       }
 

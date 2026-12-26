@@ -64,7 +64,7 @@ class ReferenceImage extends EventTarget {
     win.style.minHeight = "150px";
     win.style.background = `url(${imgGrid}) #191919`;
   
-    win.name = "Reference Image";
+    win.name = "Imagen de referencia";
     win.setPosition(x, y);
 
     this.xPos = x;

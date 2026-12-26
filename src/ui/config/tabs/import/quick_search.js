@@ -2,6 +2,44 @@ import { css, html, LitElement } from "lit";
 import GallerySkin from "../../../gallery/skin.js";
 import { clamp } from "../../../../helpers.js";
 
+// Solo para mostrar: a la galería se le envía siempre el valor original en inglés.
+const PART_LABELS = {
+  "Full Skin": "Skin completa",
+  "Base": "Base",
+  "Face/Hair": "Cara/Pelo",
+  "Hat/Helmet": "Sombrero/Casco",
+  "Shirt": "Camiseta",
+  "Jacket": "Chaqueta",
+  "Pants": "Pantalones",
+  "Costume/Outfit": "Disfraz/Conjunto",
+  "Armor": "Armadura",
+  "Accessory": "Accesorio",
+  "Shoes/Footwear": "Calzado",
+  "Player Head Block": "Cabeza de jugador",
+};
+
+const CATEGORY_LABELS = {
+  "Other": "Otros",
+  "Adventure": "Aventura",
+  "Animal": "Animales",
+  "Anime": "Anime",
+  "Cartoons": "Dibujos animados",
+  "Comics": "Cómics",
+  "Heroes": "Héroes",
+  "Villains": "Villanos",
+  "Mobs": "Mobs",
+  "Holiday": "Fiestas",
+  "Objects": "Objetos",
+  "Movies and TV": "Cine y TV",
+  "Games": "Juegos",
+  "History": "Historia",
+  "Fantasy": "Fantasía",
+  "Sci-Fi": "Ciencia ficción",
+  "Horror": "Terror",
+  "Nature": "Naturaleza",
+  "Food / Drink": "Comida y bebida",
+};
+
 class QuickSearch extends LitElement {
   static properties = {
     _galleryData: {state: true},
@@ -322,13 +360,13 @@ class QuickSearch extends LitElement {
     select.id = "parts";
 
     const unset = document.createElement("option");
-    unset.textContent = "All";
+    unset.textContent = "Todas";
     unset.value = "";
 
     select.appendChild(unset);
     this.parts.forEach(part => {
       const option = document.createElement("option");
-      option.textContent = part;
+      option.textContent = PART_LABELS[part] || part;
       option.value = part;
 
       if (this.part === part) {
@@ -351,14 +389,14 @@ class QuickSearch extends LitElement {
     select.id = "categories";
 
     const unset = document.createElement("option");
-    unset.textContent = "All";
+    unset.textContent = "Todas";
     unset.value = "";
 
     select.appendChild(unset);
 
     this.categories.forEach(category => {
       const option = document.createElement("option");
-      option.textContent = category;
+      option.textContent = CATEGORY_LABELS[category] || category;
       option.value = category;
 
       if (this.category === category) {

@@ -169,7 +169,7 @@ class RecentColorPaletteTab extends Tab {
   _createColor(color) {
     const button = document.createElement("button");
     button.classList = ["color"];
-    button.title = `Set color to ${color}`
+    button.title = `Usar el color ${color}`
 
     button.style.backgroundColor = color;
     button.setAttribute("color", color);

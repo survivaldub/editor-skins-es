@@ -9,11 +9,11 @@ It is based on the original commit
 
 ## What we changed
 
-- **Translation:** most of the desktop interface is in Spanish (tools, layers, palettes, import and export).
+- **Translation:** most of the interface is in Spanish (tools, colors, palettes, layers, import and export, including the gallery filters).
 - **Body part buttons** (`src/ui/tools/part_toggles.js`): they show a preview of the current skin instead of fixed images.
 - **Starting skin** (`src/editor/main.js`): new projects open with `/skins/steve.png` on the first layer. If that image can't be loaded, the layer stays blank, like the original.
 - **Fullscreen** (`src/ui/main.js`): the button asks for browser fullscreen on every layout, and the editor covers the whole window.
-- **Styles** (`src/ui/config/main.js`, `src/ui/config/tabs/import/quick_search.js`): wider side panel, and changes to the tab buttons and the gallery search.
+- **Styles** (`src/ui/config/main.js`, `src/ui/config/tabs/import/quick_search.js`, `src/ui/mobile/components/tab_group.js`): wider side panel, and changes to the tab buttons and the gallery search, and mobile tabs sized to fit the Spanish names.
 - `package-lock.json`: dependency versions used in our build.
 
 This source was recreated in December 2026 to match the build we were using on our site since August.

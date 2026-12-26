@@ -34,7 +34,7 @@ class ImportTab extends Tab {
   ]
 
   constructor(ui) {
-    super({name: "Import", title: "Import [3]/[Alt+I]\nImport skins and project files."});
+    super({name: "Importar", title: "Importar [3]/[Alt+I]\nImporta skins y archivos de proyecto."});
     this.ui = ui;
     this.editor = this.ui.editor;
 

@@ -32,10 +32,10 @@ class ShadeToolConfig extends BaseToolConfig {
       },
       shadeStyle: {
         type: "select",
-        options: [{icon: "lighten", value: "lighten", title: "Set shade style to lighten"}, {icon: "saturate", value: "saturate", title: "Set shade style to saturate"}]
+        options: [{icon: "lighten", value: "lighten", title: "Estilo: luminosidad"}, {icon: "saturate", value: "saturate", title: "Estilo: saturación"}]
       },
-      shadeOnce: {type: "toggle", icon: "shade-once", title: "Shade only once\nShade any pixel only once in a stroke."},
-      shadeLighten: {type: "toggle", icon: "shade-lighten", title: "Lighten shaded pixels"},
+      shadeOnce: {type: "toggle", icon: "shade-once", title: "Sombrear una vez\nCada píxel se sombrea una sola vez por trazo."},
+      shadeLighten: {type: "toggle", icon: "shade-lighten", title: "Aclarar los píxeles sombreados"},
     }, mobile);
     this.tool = new ShadeTool(config);
   }
@@ -80,26 +80,26 @@ class ShadeToolConfig extends BaseToolConfig {
     return html`
       <div id="main-mobile" class="group">
         <div>
-          <p class="title">Effects</p>
+          <p class="title">Efectos</p>
           <div class="group-sm">
             ${this._shadeOnceControl()}
             ${this._shadeLightenControl()}
           </div>
         </div>
         <div>
-          <p class="title">Size</p>
+          <p class="title">Tamaño</p>
           ${this._sizeControl()}
         </div>
         <div>
-          <p class="title">Shape</p>
+          <p class="title">Forma</p>
           ${this._shapeControl()}
         </div>
         <div>
-          <p class="title">Style</p>
+          <p class="title">Estilo</p>
           ${this._shadeStyleControl()}
         </div>
         <div>
-          <p class="title">Force</p>
+          <p class="title">Fuerza</p>
           ${this._forceControl()}
         </div>
       </div>

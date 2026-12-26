@@ -11,17 +11,17 @@ const defaultPalettes = [
     scale: 14
   },
   {
-    name: "Skin Tones",
+    name: "Tonos de piel",
     palette: ["#c27f7c","#d79d93","#e6b1a4","#efc8b8","#f7dece","#c27764","#cf9475","#e0b08a","#f0c697","#f3d2a2","#7e4855","#9a5b5d","#a97266","#bd8e76","#d5ab88","#5d3740","#754540","#8b5949","#a06e53","#af7e57","#2e1e30","#412431","#582f34","#6f403a","#7a4d3e"],      
     "scale": 10
   },
   {
-    name: "Pastels",
+    name: "Pasteles",
     palette: ["#d26a3d","#df8433","#ea9d31","#f2b23a","#f8cb43","#ffe27a","#fff5c7","#c1567b","#dc6272","#f17b7b","#f89f96","#fcb7af","#ffd6cc","#ffebe6","#c156b4","#dc62b3","#f17bba","#f896c1","#fcafd0","#ffccdd","#ffe6ee","#5c56c1","#8362dc","#aa7bf1","#c696f8","#d6affc","#ebccff","#f5e6ff","#5d8ed4","#669ede","#6cade5","#74c0ee","#91d3f2","#adeafa","#ddf8fe","#226468","#267776","#298d86","#31a591","#3ec4a2","#62dcb3","#95efd2"],
     scale: 14
   },
   {
-    name: "Nature",
+    name: "Naturaleza",
     palette: ["#242e23","#313f2e","#445539","#546a3e","#6b8347","#88a150","#aac156","#1b261d","#293a29","#375033","#486940","#5d874f","#70a059","#83b861","#271213","#3d1d1e","#5a2b2a","#723b32","#8a523e","#9d6a53","#b18875","#45201a","#5b2720","#77352b","#934335","#b45e41","#ca7b5c","#d99a84","#ad7048","#b3804d","#c6a064","#d8bc79","#e0ca8a","#ecdfa5","#f5edcd"],
     scale: 14
   },
@@ -31,7 +31,7 @@ const defaultPalettes = [
     scale: 8
   },
   {
-    name: "Ruby",
+    name: "Rubí",
     palette:["#160a1c","#2c152c","#472246","#772655","#b42552","#e8453c","#f27343","#fba948","#ffcb6d","#ffee94","#fdffcf"],
     scale: 11
   },
@@ -215,7 +215,7 @@ class PresetPaletteTab extends Tab {
   _createColor(color) {
     const button = document.createElement("button");
     button.classList = ["color"];
-    button.title = `Set color to ${color}`
+    button.title = `Usar el color ${color}`
 
     button.style.backgroundColor = color;
     button.setAttribute("color", color);

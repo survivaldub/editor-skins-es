@@ -25,9 +25,9 @@ class PenToolConfig extends BaseToolConfig {
         type: "select",
         options: [{icon: "square", value: "square"}, {icon: "circle", value: "circle"}],
       },
-      mirror: {type: "toggle", icon: "mirror", title: "Toggle mirror\nMirrors the stroke across the skin"},
-      camo: {type: "toggle", icon: "camo", title: "Toggle camo\nRandomly lightens and darkens the current color"},
-      blend: {type: "toggle", icon: "blend", title: "Toggle blend\nRandomly selects colors from the blend palette"},
+      mirror: {type: "toggle", icon: "mirror", title: "Espejo\nRepite el trazo en el otro lado de la skin"},
+      camo: {type: "toggle", icon: "camo", title: "Camuflaje\nAclara y oscurece al azar el color actual"},
+      blend: {type: "toggle", icon: "blend", title: "Mezcla\nElige al azar colores de la paleta de mezcla"},
     }, mobile);
     this.tool = new PenTool(config);
   }
@@ -63,7 +63,7 @@ class PenToolConfig extends BaseToolConfig {
     return html`
       <div id="main-mobile" class="group">
         <div>
-          <p class="title">Effects</p>
+          <p class="title">Efectos</p>
           <div class="group-sm">
             ${this._mirrorControl()}
             ${this._camoControl()}
@@ -71,11 +71,11 @@ class PenToolConfig extends BaseToolConfig {
           </div>
         </div>
         <div>
-          <p class="title">Size</p>
+          <p class="title">Tamaño</p>
           ${this._sizeControl()}
         </div>
         <div>
-          <p class="title">Shape</p>
+          <p class="title">Forma</p>
           ${this._shapeControl()}
         </div>
       </div>

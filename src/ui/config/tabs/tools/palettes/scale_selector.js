@@ -53,9 +53,9 @@ class NCRSPaletteScaleSelector extends LitElement {
     const incrementDisabled = this.scale >= this.max;
 
     return html`
-      <ncrs-button ?disabled=${decrementDisabled} @click=${this._onDecrement} title="Decrement scale.">-</ncrs-button>
+      <ncrs-button ?disabled=${decrementDisabled} @click=${this._onDecrement} title="Menos columnas.">-</ncrs-button>
       ${this._input}
-      <ncrs-button ?disabled=${incrementDisabled} @click=${this._onIncrement} title="Increment scale.">+</ncrs-button>
+      <ncrs-button ?disabled=${incrementDisabled} @click=${this._onIncrement} title="Más columnas.">+</ncrs-button>
     `;
   }
 
@@ -70,7 +70,7 @@ class NCRSPaletteScaleSelector extends LitElement {
   _createInput() {
     const input = document.createElement("input");
     input.id = "input";
-    input.title = "Palette width";
+    input.title = "Columnas de la paleta";
     input.type = "number";
     input.inputmode = "numeric";
     input.addEventListener("input", event => this._onInput(event));

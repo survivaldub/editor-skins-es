@@ -149,12 +149,12 @@ class ColorDrawer {
     
     const colorPickerTab = new MobileTab();
     colorPickerTab.id = "color-picker-tab";
-    colorPickerTab.name = "Color Picker";
+    colorPickerTab.name = "Selector de color";
     colorPickerTab.appendChild(this.colorPicker);
     tabGroup.appendChild(colorPickerTab);
     
     const paletteTab = new MobileTab();
-    paletteTab.name = "Palettes";
+    paletteTab.name = "Paletas";
     paletteTab.appendChild(this._createPaletteTabs());
     tabGroup.appendChild(paletteTab);
 
