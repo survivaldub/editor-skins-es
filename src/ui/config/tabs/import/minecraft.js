@@ -66,7 +66,7 @@ class MinecraftImport extends LitElement {
       <form @submit=${this._formSubmit}>
         ${this.input}
         <ncrs-button ?disabled=${this._processing} @click=${this._buttonSubmit}>
-          ${this._processing ? "Processing..." : "Import Skin from Minecraft" }
+          ${this._processing ? "Procesando..." : "Importar Skin de Usuario" }
         </ncrs-button>
       </form>
     `;

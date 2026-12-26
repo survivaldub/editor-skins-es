@@ -108,11 +108,11 @@ class ImportTabButtons extends LitElement {
           ${this.minecraftImport}
           <hr>
         </div>
-        <ncrs-button part="png-import" @click=${this.pngOpen} title="Import a skin .png file as a new layer.">Import Skin from File (.png)</ncrs-button>
-        <ncrs-button part="ncrs-import" @click=${this.ncrsOpen} title="Import a .ncrs project file.">Import Project from File (.ncrs)</ncrs-button>
+        <ncrs-button part="png-import" @click=${this.pngOpen} title="Importa un archivo .png de skin como una nueva capa.">Importar Skin (.png)</ncrs-button>
+        <ncrs-button part="ncrs-import" @click=${this.ncrsOpen} title="Importa un archivo de proyecto .ncrs.">Importar Proyecto (.ncrs)</ncrs-button>
         <div part="reference-image">
           <hr>
-          <ncrs-button @click=${this.referenceImageOpen} title="Add a reference image.">Add Reference Image</ncrs-button>
+          <ncrs-button @click=${this.referenceImageOpen} title="Añade una imagen de referencia.">Añadir Imagen de Referencia</ncrs-button>
         </div>
       </div>`;
   }

@@ -8,8 +8,8 @@ class BucketTool extends BaseTool {
     super(config, {
       id: "bucket",
       icon: "bucket",
-      name: "Paint Bucket [G]",
-      description: "Simple tool for filling large closed areas with a specific color.\nUse the left mouse button to fill, and the right mouse button to erase.",
+      name: "Cubo de Relleno [G]",
+      description: "Herramienta para rellenar áreas cerradas con un color específico.\nUsa el botón izquierdo para rellenar y el derecho para borrar.",
       providesColor: true, // Whether or not drawing with this tool adds to recent colors.
       desktopLayout: true,
       mobileLayout: true,

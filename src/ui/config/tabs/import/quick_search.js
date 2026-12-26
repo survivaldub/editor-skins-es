@@ -44,13 +44,25 @@ class QuickSearch extends LitElement {
       gap: 0.25rem;
       padding: 0.5rem;
       background-color: #191919;
-      height: 256px;
+      height: 260px;
+      max-height: 260px;
+      overflow-y: auto;
+      box-sizing: border-box;
+      border-radius: 4px;
+      align-content: start;
     }
 
     #nav {
-      margin-top: 0.25rem;
+      margin-top: 0.5rem;
       display: flex;
       justify-content: space-between;
+      align-items: center;
+      padding: 0.25rem;
+      background-color: #131315;
+      border-radius: 4px;
+      box-sizing: border-box;
+      position: relative;
+      z-index: 10;
     }
 
     #nav ncrs-button {
@@ -176,31 +188,31 @@ class QuickSearch extends LitElement {
       <div id="search-area">
         <div id="search">
           ${this.searchField}
-          <ncrs-button id="search-button" part="search-button" title="Submit search" @click=${this._setQuery}>
+          <ncrs-button id="search-button" part="search-button" title="Buscar" @click=${this._setQuery}>
             <ncrs-icon icon="search" color="var(--text-color)"></ncrs-icon>
           </ncrs-button>
         </div>
-        <ncrs-toggle id="ignore-variant" @toggle=${this._toggleIgnoreModel} title="Ignore skin model when searching the gallery.">
-          <div slot="before">Ignore Model</div>
+        <ncrs-toggle id="ignore-variant" @toggle=${this._toggleIgnoreModel} title="Ignorar el modelo al buscar en la galería.">
+          <div slot="before">Ignorar Modelo</div>
           <ncrs-icon slot="off" icon="box-unchecked" color="var(--text-color)"></ncrs-icon>
           <ncrs-icon slot="on" icon="box-checked" color="var(--text-color)"></ncrs-icon>
         </ncrs-toggle>
       </div>
       <div id="filters">
         <div>
-          <label for="parts">Part</label>
+          <label for="parts">Parte</label>
           ${this._createPartsFilter()}
         </div>
         <div>
-          <label for="parts">Category</label>
+          <label for="parts">Categoría</label>
           ${this._createCategoriesFilter()}
         </div>
       </div>
       ${skins}
       <div id="nav">
-        <ncrs-button @click=${this._navBack}>Back</ncrs-button>
+        <ncrs-button @click=${this._navBack}>Anterior</ncrs-button>
         <span>${this.page} / ${this.pageCount}</span>
-        <ncrs-button @click=${this._navNext}>Next</ncrs-button>
+        <ncrs-button @click=${this._navNext}>Siguiente</ncrs-button>
       </div>
     `;
   }
@@ -296,7 +308,7 @@ class QuickSearch extends LitElement {
   _createSearchField() {
     const input = document.createElement("input");
     input.type = "text";
-    input.placeholder = "Search for skins";
+    input.placeholder = "Buscar skins";
 
     input.addEventListener("change", () => {
       this._setQuery();

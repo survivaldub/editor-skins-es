@@ -130,7 +130,7 @@ class BlendPaletteTab extends Tab {
   ]
 
   constructor(ui, colorPicker) {
-    super({name: "Blend Palette", buttonPart: "blend-palette"});
+    super({name: "Mezcla", buttonPart: "blend-palette"});
 
     this.ui = ui;
     this.editor = this.ui.editor;
@@ -157,8 +157,8 @@ class BlendPaletteTab extends Tab {
           <div id="colors">
             ${plusButton}
           </div>
-          <p>Click the plus to add a color to the blend palette.</p>
-          <p>Colors in this palette will be randomly sampled by tools with the blend effect on.</p>
+          <p>Haz clic en el botón + para añadir un color a la paleta de mezcla.</p>
+          <p>Los colores de esta paleta se combinarán al activar la herramienta de mezcla.</p>
         </div>
       `
     }

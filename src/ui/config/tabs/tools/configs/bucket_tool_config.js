@@ -56,10 +56,10 @@ class BucketToolConfig extends BaseToolConfig {
   renderDesktop() {
     return html`
       <div id="main">
-        <h2>Bucket Tool</h2>
+        <h2>Cubo de Relleno</h2>
         <div class="group">
           <div>
-            <p class="title">Effects</p>
+            <p class="title">Efectos</p>
             <div class="group-sm">
               ${this._camoControl()}
               ${this._blendControl()}
@@ -67,7 +67,7 @@ class BucketToolConfig extends BaseToolConfig {
             </div>
           </div>
         </div>
-        <p class="title">Fill Style</p>
+        <p class="title">Estilo de Relleno</p>
         <div>
           ${this._fillStyleControl()}
         </div>

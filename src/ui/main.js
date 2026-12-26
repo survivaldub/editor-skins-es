@@ -35,6 +35,15 @@ class UI extends LitElement {
     :host(.fullscreen) {
       --toggle-fullscreen: none;
       --toggle-minimize: block;
+      position: fixed !important;
+      top: 0 !important;
+      left: 0 !important;
+      width: 100vw !important;
+      height: 100vh !important;
+      z-index: 999999 !important;
+      margin: 0 !important;
+      border-radius: 0 !important;
+      background-color: #13013C;
     }
 
     :host(.fullscreen-browser) {
@@ -189,19 +198,25 @@ class UI extends LitElement {
     if (this.classList.contains("minimized")) {
       this.classList.replace("minimized", "fullscreen");
 
-      if (!isIOS && this._getValidLayout() === "mobile") {
-        this.requestFullscreen().then(() => {
-          this._browserFullScreen = true;
-          this.classList.add("fullscreen-browser");
-        });
-      }
+      try {
+        if (this.requestFullscreen) {
+          this.requestFullscreen().catch(() => {});
+        } else if (this.webkitRequestFullscreen) {
+          this.webkitRequestFullscreen();
+        }
+      } catch {}
+    } else {
+      this.classList.replace("fullscreen", "minimized");
 
-    } else if (this.classList.contains("fullscreen")) {
-      if (this._browserFullScreen) {
-        document.exitFullscreen();      
-      } else {
-        this.classList.replace("fullscreen", "minimized");
-      }
+      try {
+        if (document.fullscreenElement || document.webkitFullscreenElement) {
+          if (document.exitFullscreen) {
+            document.exitFullscreen().catch(() => {});
+          } else if (document.webkitExitFullscreen) {
+            document.webkitExitFullscreen();
+          }
+        }
+      } catch {}
     }
   }
 

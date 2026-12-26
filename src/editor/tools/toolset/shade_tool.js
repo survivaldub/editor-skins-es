@@ -8,8 +8,8 @@ class ShadeTool extends BrushBaseTool {
     super(config, {
       id: "shade",
       icon: "shading",
-      name: "Shade [S]",
-      description: "Makes pixels lighter/darker or adjusts their color based on the palette.\nUse the left mouse button to darken, and the right mouse button to lighten.",
+      name: "Sombreado [S]",
+      description: "Oscurece o aclara píxeles para añadir textura.\nUsa el botón izquierdo para oscurecer y el derecho para aclarar.",
       providesColor: false, // Whether or not drawing with this tool adds to recent colors.,
       disableMirror: true, // Whether to disable the mirror.
       desktopLayout: true,

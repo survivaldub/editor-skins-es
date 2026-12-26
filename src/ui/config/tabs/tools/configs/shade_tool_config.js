@@ -43,28 +43,28 @@ class ShadeToolConfig extends BaseToolConfig {
   renderDesktop() {
     return html`
       <div id="main">
-        <h2>Shade Tool</h2>
+        <h2>Sombreado</h2>
         <div class="group">
           <div>
-            <p class="title">Size</p>
+            <p class="title">Tamaño</p>
             ${this._sizeControl()}
           </div>
           <div>
-            <p class="title">Shape</p>
+            <p class="title">Forma</p>
             ${this._shapeControl()}
           </div>
           <div>
-            <p class="title">Style</p>
+            <p class="title">Estilo</p>
             ${this._shadeStyleControl()}
           </div>
         </div>
         <div class="group">
           <div>
-            <p class="title">Force</p>
+            <p class="title">Fuerza</p>
             ${this._forceControl()}
           </div>
           <div>
-            <p class="title">Effects</p>
+            <p class="title">Efectos</p>
             <div class="group-sm">
               ${this._shadeOnceControl()}
               ${this._shadeLightenControl()}

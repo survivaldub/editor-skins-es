@@ -19,7 +19,7 @@ class ExportTab extends Tab {
   ]
 
   constructor(ui) {
-    super({name: "Save", title: "Save [4]\nExport skins, project files, and share to gallery."});
+    super({name: "Guardar", title: "Guardar [4]\nExporta skins, proyectos y comparte en la galería."});
     
     this.buttons = new ExportTabButtons(ui, ui.editor);
 

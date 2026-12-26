@@ -178,16 +178,16 @@ class LayerList extends LitElement {
       <div id="list">
         ${layersDiv}
         <div id="buttons">
-          <ncrs-button id="add-button" @click=${this._addLayer} title="Add layer [Shift+N]">
+          <ncrs-button id="add-button" @click=${this._addLayer} title="Añadir capa [Shift+N]">
             <ncrs-icon part="icon" icon="add" color="var(--text-color)"></ncrs-icon>
           </ncrs-button>
-          <ncrs-button id="remove-button" @click=${this._removeLayer} title="Remove current layer [Del]">
+          <ncrs-button id="remove-button" @click=${this._removeLayer} title="Eliminar capa actual [Supr]">
             <ncrs-icon part="icon" icon="remove" color="var(--text-color)"></ncrs-icon>
           </ncrs-button>
-          <ncrs-button id="clone-button" @click=${this._cloneLayer} title="Clone current layer [Shift+D]">
+          <ncrs-button id="clone-button" @click=${this._cloneLayer} title="Clonar capa actual [Shift+D]">
             <ncrs-icon part="icon" icon="clone" color="var(--text-color)"></ncrs-icon>
           </ncrs-button>
-          <ncrs-button id="merge-button" @click=${this._mergeLayer} title="Merge current layer with below [Shift+M]" ?disabled=${mergeDisabled}>
+          <ncrs-button id="merge-button" @click=${this._mergeLayer} title="Combinar capa con la inferior [Shift+M]" ?disabled=${mergeDisabled}>
             <ncrs-icon part="icon" icon="merge" color="var(--text-color)"></ncrs-icon>
           </ncrs-button>
         </div>

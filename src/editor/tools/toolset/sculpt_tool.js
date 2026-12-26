@@ -6,8 +6,8 @@ class SculptTool extends BrushBaseTool {
     super(config, {
       id: "sculpt",
       icon: "sculpt",
-      name: "Sculpt [Shift+S]",
-      description: "Copy pixels from base layer to overlay.\nOnly works when overlay is visible.\nUse the left mouse copy pixels up, and the right mouse button to copy them down.",
+      name: "Esculpir [Shift+S]",
+      description: "Copia píxeles de la capa base a la capa externa.\nFunciona únicamente cuando la capa externa está visible.\nUsa el botón izquierdo para copiar arriba y el derecho para copiar abajo.",
       providesColor: false, // Whether or not drawing with this tool adds to recent colors.
       desktopLayout: true,
       mobileLayout: true,

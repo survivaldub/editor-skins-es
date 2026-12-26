@@ -140,7 +140,7 @@ class PresetPaletteTab extends Tab {
   ]
 
   constructor(colorPicker) {
-    super({name: "Palette"});
+    super({name: "Paleta"});
 
     this.colorPicker = colorPicker;
     this.palettes = this._loadPalettes();
@@ -174,7 +174,7 @@ class PresetPaletteTab extends Tab {
         <div id="options">
           <ncrs-palette-scale-selector id="scale" scale=${this.scale} @update=${this._onScaleUpdate}></ncrs-palette-scale-selector>
           <div>
-            <label id="palette-label" for="palette-select">Select palette</label>
+            <label id="palette-label" for="palette-select">Seleccionar paleta</label>
             ${this.select}
           </div>
         </div>

@@ -31,19 +31,19 @@ class EraseToolConfig extends BaseToolConfig {
   renderDesktop() {
     return html`
       <div id="main">
-        <h2>Erase Tool</h2>
+        <h2>Goma de Borrar</h2>
         <div class="group">
           <div>
-            <p class="title">Size</p>
+            <p class="title">Tamaño</p>
             ${this._sizeControl()}
           </div>
           <div>
-            <p class="title">Shape</p>
+            <p class="title">Forma</p>
             ${this._shapeControl()}
           </div>
         </div>
         <div>
-          <p class="title">Effects</p>
+          <p class="title">Efectos</p>
           <div class="group-sm">
             ${this._mirrorControl()}
           </div>

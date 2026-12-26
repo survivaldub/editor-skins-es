@@ -41,10 +41,10 @@ class ExportTabButtons extends LitElement {
   render() {
     return html`
       <div id="buttons">
-        <ncrs-button @click=${this.downloadPNG} title="Export current skin as a PNG image file.">Export Image (.png)</ncrs-button>
-        <ncrs-button @click=${this.downloadNCRS} title="Export current skin project, including layers.">Export Project (.ncrs)</ncrs-button>
+        <ncrs-button @click=${this.downloadPNG} title="Exporta la skin actual como archivo de imagen PNG.">Exportar Imagen (.png)</ncrs-button>
+        <ncrs-button @click=${this.downloadNCRS} title="Exporta el proyecto de la skin con todas sus capas.">Exportar Proyecto (.ncrs)</ncrs-button>
         <hr>
-        <ncrs-button @click=${this.showExportForm}>Share to Gallery</ncrs-button>
+        <ncrs-button @click=${this.showExportForm}>Compartir en Galería</ncrs-button>
       </div>
     `;
   }

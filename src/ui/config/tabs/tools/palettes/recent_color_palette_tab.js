@@ -103,7 +103,7 @@ class RecentColorPaletteTab extends Tab {
   ]
 
   constructor(ui, colorPicker) {
-    super({name: "Recent Colors"});
+    super({name: "Recientes"});
 
     this.ui = ui;
     this.editor = this.ui.editor;
@@ -123,10 +123,10 @@ class RecentColorPaletteTab extends Tab {
       return html`
         <div id="main">
           <p>
-            No recent colors.
+            Sin colores recientes.
           </p>
           <p>
-            Colors you use in your skin will show up here.
+            Los colores que utilices en tu skin aparecerán aquí.
           </p>
         </div>
       `;

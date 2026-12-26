@@ -5,8 +5,8 @@ class PenTool extends BrushBaseTool {
     super(config, {
       id: "pen",
       icon: "brush",
-      name: "Brush [B]",
-      description: "Simple tool for drawing.\nUse the left mouse button to draw, and the right mouse button to erase.",
+      name: "Pincel [B]",
+      description: "Herramienta básica para dibujar.\nUsa el botón izquierdo del ratón para pintar y el derecho para borrar.",
       providesColor: true, // Whether or not drawing with this tool adds to recent colors.
       desktopLayout: true,
       mobileLayout: true,

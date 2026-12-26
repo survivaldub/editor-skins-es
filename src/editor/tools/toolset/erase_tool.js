@@ -7,8 +7,8 @@ class EraseTool extends BrushBaseTool {
       {
         id: "eraser",
         icon: "eraser",
-        name: "Erase [E]",
-        description: "Simple tool for erasing.\nUse either the left or right mouse button to erase.",
+        name: "Goma de Borrar [E]",
+        description: "Herramienta básica para borrar píxeles en la capa seleccionada.",
         providesColor: false, // Whether or not drawing with this tool adds to recent colors.
         desktopLayout: true,
         mobileLayout: true,

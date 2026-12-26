@@ -9,7 +9,7 @@ class LayersTab extends Tab {
   ];
 
   constructor(editor) {
-    super({name: "Layer", title: "Layer [2]/[Alt+L]\nApply filters and edit current layer."});
+    super({name: "Capa", title: "Capa [2]/[Alt+L]\nAplica filtros y edita la capa activa."});
 
     this.editor = editor;
     

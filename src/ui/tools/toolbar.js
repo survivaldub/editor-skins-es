@@ -73,9 +73,9 @@ class Toolbar extends LitElement {
       <div id="toolbar">
         ${this.toolSet}
         <div>
-          <p class="label">Parts</p>
+          <p class="label">Partes</p>
           ${this.partToggles}
-          <p class="label">Model</p>
+          <p class="label">Modelo</p>
           ${this.modelToggle}
           ${this.editorToggles}
         </div>

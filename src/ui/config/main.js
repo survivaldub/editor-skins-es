@@ -10,8 +10,8 @@ import SettingsTab from "./tabs/settings.js";
 class Config extends LitElement {
   static styles = css`
     :host {
-      min-width: 290px;
-      width: 290px;
+      min-width: 340px;
+      width: 340px;
     }
 
     ncrs-tab-group {
@@ -34,7 +34,7 @@ class Config extends LitElement {
 
     ncrs-tab-group::part(buttons) {
       display: flex;
-      gap: 0.25rem;
+      gap: 0.15rem;
       background-color: #131315;
       padding-top: 0.25rem;
     }
@@ -48,8 +48,9 @@ class Config extends LitElement {
       text-align: center;
       color: white;
       user-select: none;
-      padding: 0.25rem;
-      padding-top: 0px;
+      padding: 0.2rem 0.25rem;
+      font-size: 12.5px;
+      white-space: nowrap;
       margin-top: 0.25rem;
       border-top-left-radius: 0.25rem;
       border-top-right-radius: 0.25rem;

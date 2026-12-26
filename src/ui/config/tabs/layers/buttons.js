@@ -54,29 +54,29 @@ class LayersTabButtons extends LitElement {
   render() {
     return html`
       <div id="layer-buttons">
-        <ncrs-button @click=${this.swapFrontBack} title="Flip the skin's front with its back.">
+        <ncrs-button @click=${this.swapFrontBack} title="Girar el frente de la skin hacia la espalda.">
           <ncrs-icon icon="flip-front-back" color="var(--text-color)"></ncrs-icon>
-          <p>Flip Front / Back</p>
+          <p>Girar Frente / Espalda</p>
         </ncrs-button>
-        <ncrs-button @click=${this.swapLeftRight} title="Flip the current skin horizontally.">
+        <ncrs-button @click=${this.swapLeftRight} title="Girar la skin horizontalmente.">
           <ncrs-icon icon="flip-left-right" color="var(--text-color)"></ncrs-icon>
-          <p>Flip Left / Right</p>
+          <p>Girar Izq. / Der.</p>
         </ncrs-button>
-        <ncrs-button @click=${this.swapBodyOverlay} title="Swap the base layer of the skin with its overlay.">
+        <ncrs-button @click=${this.swapBodyOverlay} title="Intercambiar la capa base con la capa externa.">
           <ncrs-icon icon="swap-body-overlay" color="var(--text-color)"></ncrs-icon>
-          <p>Swap Base / Overlay</p>
+          <p>Intercambiar Base / Externa</p>
         </ncrs-button>
-        <ncrs-button @click=${this.flattenLayerOverlay} title="Flatten the overlay in to the base of the skin on the selected layer.">
+        <ncrs-button @click=${this.flattenLayerOverlay} title="Combinar la capa externa en la capa base.">
           <ncrs-icon icon="flatten-overlay-base" color="var(--text-color)"></ncrs-icon>
-          <p>Flatten Overlay</p>
+          <p>Acoplar Capa Externa</p>
         </ncrs-button>
-        <ncrs-button @click=${this.clearLayerBase} title="Erases the base of the skin on the selected layer.">
+        <ncrs-button @click=${this.clearLayerBase} title="Borrar el contenido de la capa base.">
           <ncrs-icon icon="erase-base" color="var(--text-color)"></ncrs-icon>
-          <p>Erase Base</p>
+          <p>Borrar Base</p>
         </ncrs-button>
-        <ncrs-button @click=${this.clearLayerOverlay} title="Erases the overlay of the skin on the selected layer.">
+        <ncrs-button @click=${this.clearLayerOverlay} title="Borrar el contenido de la capa externa.">
           <ncrs-icon icon="erase-overlay" color="var(--text-color)"></ncrs-icon>
-          <p>Erase Overlay</p>
+          <p>Borrar Externa</p>
         </ncrs-button>
       </div>
       `;
